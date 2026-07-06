@@ -4,7 +4,7 @@
 variable "vpc_name" {
   description = "VPC used in this project"
   type = string 
-  default = "3 tier vpc"
+  default = "portfolio tracker vpc"
 }
 
 # VPC CIDR Block
@@ -22,14 +22,14 @@ variable "vpc_availability_zones" {
 }
 
 # VPC Public Subnets
-variable "vpc_web_tier_subnets" {
+variable "vpc_tracker_subnets" {
   description = "VPC Public Subnets"
   type = list(string)
   default = ["10.0.10.0/24", "10.0.11.0/24"]
 }
 
 # VPC Private Subnets
-variable "vpc_app_tier_subnets" {
+variable "vpc_backend_subnets" {
   description = "VPC Private Subnets"
   type = list(string)
   default = ["10.0.20.0/24", "10.0.21.0/24"]

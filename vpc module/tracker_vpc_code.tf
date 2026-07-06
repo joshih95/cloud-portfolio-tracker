@@ -9,8 +9,8 @@ module "vpc" {
   name = "${local.name}-${var.vpc_name}"
   cidr = var.vpc_cidr_block
   azs             = var.vpc_availability_zones
-  public_subnets  = var.vpc_web_tier_subnets
-  private_subnets = var.vpc_app_tier_subnets  
+  public_subnets  = var.vpc_tracker_subnets
+  private_subnets = var.vpc_backend_subnets  
 
   # Database Subnets
   database_subnets = var.vpc_database_subnets
