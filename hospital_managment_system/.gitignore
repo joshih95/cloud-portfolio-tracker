@@ -1,0 +1,199 @@
+
+##################################################
+# TERRAFORM
+##################################################
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfstate.backup
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+.terraform.lock.hcl.backup
+
+# Keep .terraform.lock.hcl tracked for reproducible providers
+# Keep *.tf files tracked
+# Keep *.tfvars.example tracked
+
+##################################################
+# TERRAFORM SENSITIVE VARIABLES
+##################################################
+
+*.tfvars
+*.auto.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.auto.tfvars.example
+
+##################################################
+# AWS CREDENTIALS
+##################################################
+
+.aws/
+credentials
+config
+*.pem
+*.ppk
+*.key
+.aws-sam/
+
+# Never commit actual credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+##################################################
+# PYTHON / FASTAPI
+##################################################
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+venv/
+.venv/
+ENV/
+env/
+
+##################################################
+# REACT / NODE.JS
+##################################################
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+dist/
+build/
+coverage/
+.vite/
+
+##################################################
+# ANSIBLE
+##################################################
+
+*.retry
+vault_password_file
+.vault_pass
+ansible-vault-password.txt
+
+# Keep inventory templates and example files tracked
+
+##################################################
+# DOCKER
+##################################################
+
+*.tar
+*.tar.gz
+docker-data/
+docker-volumes/
+
+##################################################
+# JENKINS
+##################################################
+
+jenkins_home/
+secrets/
+credentials.xml
+secret.key
+secret.key.not-so-secret
+identity.key.enc
+*.jks
+
+##################################################
+# LOGS
+##################################################
+
+*.log
+logs/
+log/
+npm-debug.log*
+
+##################################################
+# SSH / SSL / CERTIFICATES
+##################################################
+
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.p12
+*.pfx
+*.crt
+*.cer
+*.key
+*.pem
+
+##################################################
+# DATABASE
+##################################################
+
+*.sql.bak
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+database-data/
+
+##################################################
+# IDE / EDITORS
+##################################################
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+##################################################
+# WINDOWS / LINUX
+##################################################
+
+Thumbs.db
+desktop.ini
+.Trash-*
+.nfs*
+
+##################################################
+# TEST / TEMPORARY FILES
+##################################################
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+
+##################################################
+# SECURITY SCANS / REPORTS
+##################################################
+
+*.sarif
+security-reports/
+secret-scan-results/
+
