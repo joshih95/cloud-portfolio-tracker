@@ -24,3 +24,7 @@ resource "aws_iam_policy" "terraform_policy" {
     ]
   })
 }
+resource "aws_iam_group_policy_attachment" "devops_attachment" {
+  group      = "hospital-devops-group"
+  policy_arn = aws_iam_policy.terraform_policy.arn
+}

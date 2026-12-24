@@ -25,3 +25,14 @@ resource "aws_iam_group_membership" "operations_members" {
 
   group = aws_iam_group.groups["hospital-operations-group"].name
 }
+
+resource "aws_iam_group_membership" "devops_members" {
+  name = "hospital_devops_members"  
+
+  users = [
+    aws_iam_user.users["hospital-devops_user_1"].name,
+    aws_iam_user.users["hospital-devops_user_2"].name
+  ]
+
+  group = aws_iam_group.groups["hospital-devops-group"].name
+}
