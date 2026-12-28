@@ -5,7 +5,7 @@ resource "aws_iam_group" "groups" {
 }
 
 resource "aws_iam_group_membership" "devloper_members" {
-  name = "hospital_devloper_members"  
+  name = "hospital_devloper_members"
 
   users = [
     aws_iam_user.users["hospital-devloper_1"].name,
@@ -27,7 +27,7 @@ resource "aws_iam_group_membership" "operations_members" {
 }
 
 resource "aws_iam_group_membership" "devops_members" {
-  name = "hospital_devops_members"  
+  name = "hospital_devops_members"
 
   users = [
     aws_iam_user.users["hospital-devops_user_1"].name,
