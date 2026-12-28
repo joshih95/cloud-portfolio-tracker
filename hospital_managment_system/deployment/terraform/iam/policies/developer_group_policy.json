@@ -1,15 +1,11 @@
-resource "aws_iam_policy" "developer_policy" {
-  name = "Hospital_developer_policy"
-  description = "Read-only AWS access for Hospital developers"
+{
+  "Version": "2012-10-17",
 
-policy = jsonencode({
-    Version = "2012-10-17"
-
-    Statement = [
+    "Statement": [
       {
-        Effect = "Allow"
+        "Effect": "Allow",
 
-        Action = [
+        "Action": [
           "ec2:Describe*",
           "s3:ListAllMyBuckets",
           "rds:Describe*",
@@ -19,10 +15,11 @@ policy = jsonencode({
           "logs:Describe*",
           "logs:Get*",
           "logs:FilterLogEvents"
-        ]
+        ],
 
-        Resource = "*"
+        "Resource": "*"
       }
     ]
-  })
-}
+  }
+
+

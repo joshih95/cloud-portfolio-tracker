@@ -1,14 +1,11 @@
-resource "aws_iam_policy" "terraform_policy" {
-  name = "Hospital-Terraform-Deployment-Policy"
+{
+    "Version": "2012-10-17",
 
-  policy = jsonencode({
-    Version = "2012-10-17"
-
-    Statement = [
+    "Statement": [
       {
-        Effect = "Allow"
+        "Effect": "Allow",
 
-        Action = [
+        "Action": [
           "ec2:*",
           "s3:*",
           "rds:*",
@@ -17,10 +14,9 @@ resource "aws_iam_policy" "terraform_policy" {
           "iam:GetRole",
           "iam:ListRoles",
           "iam:PassRole"
-        ]
+        ],
 
-        Resource = "*"
+        "Resource": "*"
       }
     ]
-  })
-}
+  }
