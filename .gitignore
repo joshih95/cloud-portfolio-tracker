@@ -4,6 +4,7 @@
 *.tfstate.*
 crash.log
 
+
 # Variable files
 *.tfvars
 *.tfvars.json
@@ -19,3 +20,7 @@ override.tf.json
 terraform.rc
 
 .vscode/
+
+# Independent Git repositories
+/aipen_website_project/
+
